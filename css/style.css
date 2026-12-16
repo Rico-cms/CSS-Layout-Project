@@ -1,0 +1,549 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Figtree", Arial, sans-serif;
+  font-size: 16px;
+  color: #565f5f;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.centered-page-width {
+  max-width: 1015px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.skip-to-main-content {
+  position: absolute;
+  left: -9999px;
+  top: 10px;
+  background: white;
+  color: #242727;
+  padding: 8px 12px;
+  z-index: 200;
+}
+
+.skip-to-main-content:focus {
+  left: 10px;
+}
+
+/* Navigation */
+.top-navigation-bar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.98);
+}
+
+.main-navigation-inner {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-navigation-bar-logo img {
+  height: 33px;
+}
+
+.main-navigation-list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.main-navigation-item {
+  position: relative;
+  padding: 20px 0;
+}
+
+.main-navigation-link {
+  color: #565f5f;
+  font-size: 15px;
+}
+
+.main-navigation-link:hover,
+.main-navigation-link.current-page-link {
+  color: #00a085;
+}
+
+.department-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 220px;
+  background: white;
+  padding: 10px 0;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.department-dropdown:hover .department-dropdown-menu,
+.department-dropdown:focus-within .department-dropdown-menu {
+  display: block;
+}
+
+.department-dropdown-menu li a {
+  display: block;
+  padding: 10px 18px;
+  color: #565f5f;
+  font-size: 14px;
+}
+
+.department-dropdown-menu li a:hover {
+  background: #f6f8f8;
+  color: #00a085;
+}
+
+.mobile-navigation-checkbox,
+.mobile-menu-button {
+  display: none;
+}
+
+/* Introduction */
+.main-introduction {
+  padding: 45px 0 40px;
+  text-align: center;
+}
+
+.main-introduction-logo {
+  width: 40px;
+  margin: 0 auto 24px;
+}
+
+.main-introduction-title {
+  margin-bottom: 36px;
+  color: #00a085;
+  font-size: 34px;
+  font-weight: 300;
+}
+
+.main-introduction-text-columns {
+  display: flex;
+  gap: 28px;
+  text-align: left;
+  font-size: 15.5px;
+}
+
+.main-introduction-text-column {
+  width: 50%;
+}
+
+/* The three main cards */
+.service-cards-section {
+  padding: 30px 0 50px;
+}
+
+.main-service-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.main-service-card {
+  min-height: 345px;
+  padding: 32px;
+  border-radius: 10px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.main-service-card:hover {
+  opacity: 0.94;
+}
+
+.patient-service-card {
+  background: #00a085;
+}
+
+.doctor-service-card {
+  background: #025b4c;
+}
+
+.clinic-service-card {
+  background: #242727;
+}
+
+.main-service-card-header img {
+  width: 24px;
+  margin-bottom: 14px;
+}
+
+.main-service-card-header h2 {
+  margin-bottom: 10px;
+  font-size: 26px;
+  font-weight: 400;
+}
+
+.main-service-card-header p {
+  max-width: 260px;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 1.3;
+}
+
+.main-service-card-country-select {
+  position: relative;
+  width: fit-content;
+  margin-top: 28px;
+}
+
+.main-service-card-country-select select {
+  appearance: none;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 4px 26px 4px 0;
+  outline: none;
+}
+
+.main-service-card-country-select select option {
+  background: white;
+  color: #242727;
+}
+
+.main-service-card-country-select::after {
+  content: "⌄";
+  position: absolute;
+  right: 0;
+  top: 42%;
+  color: white;
+  pointer-events: none;
+}
+
+/* Brand logos */
+.partner-brands-section {
+  padding: 30px 0 50px;
+}
+
+.partner-brands-section-inner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.partner-brands-section-title {
+  width: 30%;
+}
+
+.partner-brands-section-title h2 {
+  color: #00a085;
+  font-size: 26px;
+  font-weight: 300;
+  line-height: 1.35;
+}
+
+.partner-brand-logos {
+  width: 68%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px 32px;
+}
+
+.partner-brand-logos li img {
+  height: 22px;
+  opacity: 0.55;
+  filter: grayscale(100%);
+}
+
+.partner-brand-logos li img:hover {
+  opacity: 1;
+  filter: none;
+}
+
+/* Statistics section */
+.health-platform-statistics-section {
+  position: relative;
+  overflow: hidden;
+  background: #f7f2ed;
+  padding: 55px 0 65px;
+}
+
+.statistics-watermark {
+  position: absolute;
+  left: 6%;
+  bottom: -110px;
+  width: 440px;
+  height: 440px;
+  opacity: 0.14;
+  pointer-events: none;
+}
+
+.statistics-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.statistics-introduction {
+  width: 42%;
+  padding-top: 25px;
+}
+
+.statistics-introduction h2 {
+  margin-bottom: 20px;
+  color: #00a085;
+  font-size: 34px;
+  font-weight: 300;
+  line-height: 1.3;
+}
+
+.statistics-introduction p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.statistics-grid {
+  width: 55%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.statistics-box {
+  height: 250px;
+  padding: 25px 20px;
+  background: white;
+  border-radius: 5px;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.statistics-box img {
+  height: 36px;
+  margin-bottom: 16px;
+}
+
+.statistics-box h3 {
+  margin-bottom: 12px;
+  color: #00a085;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1.3;
+}
+
+.statistics-box p {
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+/* Office cards */
+.office-location-section {
+  padding: 80px 0 50px;
+}
+
+.office-section-header {
+  max-width: 480px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.office-section-header h2 {
+  margin-bottom: 20px;
+  color: #00a085;
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 1.3;
+}
+
+.office-section-header p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.office-location-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.office-location-card {
+  overflow: hidden;
+  background: white;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 6px;
+}
+
+.office-location-card:hover {
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+}
+
+.office-location-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.office-location-info {
+  padding: 18px 20px;
+  color: #747474;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.office-opening-button {
+  padding: 8px 14px;
+  background: #007c68;
+  color: white;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.office-opening-button:hover,
+.all-openings-button:hover {
+  background: #006a59;
+}
+
+/* Bottom button */
+.careers-call-to-action {
+  padding: 50px 0 80px;
+  text-align: center;
+}
+
+.careers-call-to-action h2 {
+  margin-bottom: 24px;
+  color: #242727;
+  font-size: 30px;
+  font-weight: 300;
+}
+
+.all-openings-button {
+  display: inline-block;
+  padding: 14px 22px;
+  background: #007c68;
+  color: white;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Footer */
+.page-footer {
+  padding: 24px 0;
+  border-top: 1px solid #eef2f2;
+  color: #565f5f;
+  font-size: 12px;
+  text-align: center;
+}
+
+.page-footer p {
+  margin-bottom: 8px;
+}
+
+.page-footer a {
+  color: #007c68;
+}
+
+.page-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+  .main-introduction-text-columns,
+  .partner-brands-section-inner,
+  .statistics-inner {
+    flex-direction: column;
+  }
+
+  .main-introduction-text-column,
+  .partner-brands-section-title,
+  .partner-brand-logos,
+  .statistics-introduction,
+  .statistics-grid {
+    width: 100%;
+  }
+
+  .main-service-card-grid,
+  .office-location-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile menu and columns */
+@media (max-width: 600px) {
+  .mobile-menu-button {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+  }
+
+  .mobile-menu-button span {
+    width: 24px;
+    height: 2px;
+    background: #00a085;
+  }
+
+  .main-navigation-menu {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: #00a085;
+    padding: 20px 0;
+  }
+
+  .mobile-navigation-checkbox:checked ~ .main-navigation-menu {
+    display: block;
+  }
+
+  .main-navigation-list {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .main-navigation-link,
+  .main-navigation-link.current-page-link {
+    color: white;
+  }
+
+  .main-service-card-grid,
+  .statistics-grid,
+  .office-location-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .statistics-box {
+    height: auto;
+    min-height: 220px;
+  }
+}
