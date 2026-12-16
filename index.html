@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Docplanner Group</title>
+  <link rel="icon" href="res/logo-mark.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Shortcut for keyboard users -->
+  <a class="skip-to-main-content" href="#main-content">Skip to content</a>
+
+  <!-- Top navigation -->
+  <header class="top-navigation-bar">
+    <div class="centered-page-width main-navigation-inner">
+      <a href="#" class="top-navigation-bar-logo">
+        <img src="res/logo.svg" alt="Docplanner Group" />
+      </a>
+
+      <input type="checkbox" id="mobile-navigation-checkbox" class="mobile-navigation-checkbox" />
+      <label for="mobile-navigation-checkbox" class="mobile-menu-button" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-navigation-menu" aria-label="Main navigation">
+        <ul class="main-navigation-list">
+          <li class="main-navigation-item">
+            <a href="#about" class="main-navigation-link current-page-link" aria-current="page">About us</a>
+          </li>
+          <li class="main-navigation-item">
+            <a href="#career" class="main-navigation-link">Career</a>
+          </li>
+          <li class="main-navigation-item department-dropdown">
+            <a href="#departments" class="main-navigation-link">Departments</a>
+            <ul class="department-dropdown-menu">
+              <li><a href="#">Marketing &amp; PR</a></li>
+              <li><a href="#">Customer Success &amp; Sales</a></li>
+              <li><a href="#">IT, Product, Data</a></li>
+              <li><a href="#">Finance &amp; Administration</a></li>
+              <li><a href="#">HR &amp; more</a></li>
+            </ul>
+          </li>
+          <li class="main-navigation-item">
+            <a href="#trust" class="main-navigation-link">Trust &amp; Transparency</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Introduction -->
+    <section class="main-introduction" id="about">
+      <div class="centered-page-width">
+        <img src="res/logo-mark.svg" alt="" class="main-introduction-logo" />
+        <h1 class="main-introduction-title">Helping people live longer, healthier lives</h1>
+
+        <div class="main-introduction-text-columns">
+          <div class="main-introduction-text-column">
+            <p>
+              Docplanner is creating a healthcare ecosystem that seamlessly connects
+              patients with doctors while integrating smart tools to provide quicker,
+              more precise diagnoses and treatments, with the goal of supporting 1
+              billion patient visits annually within the next decade.
+            </p>
+          </div>
+          <div class="main-introduction-text-column">
+            <p>
+              We also help doctors to better manage their practice and build their
+              online reputation. With our integrated end-to-end solution, doctors are
+              able not only to improve their online presence, but also to devote their
+              time to what really matters: their patients.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main service cards -->
+    <section class="service-cards-section" id="departments">
+      <div class="centered-page-width">
+        <div class="main-service-card-grid">
+
+          <article class="main-service-card patient-service-card">
+            <div class="main-service-card-header">
+              <img src="res/icon-patients.svg" alt="" />
+              <h2>For patients</h2>
+              <p>Find a doctor, book a visit and solve any health-related doubt</p>
+            </div>
+            <div class="main-service-card-country-select">
+              <select aria-label="Choose country">
+                <option value="" selected>Choose country</option>
+                <option value="ar">Argentina</option>
+                <option value="br">Brazil</option>
+                <option value="cl">Chile</option>
+                <option value="co">Colombia</option>
+                <option value="cz">Czech</option>
+                <option value="de">Germany</option>
+                <option value="it">Italy</option>
+                <option value="mx">Mexico</option>
+                <option value="pe">Peru</option>
+                <option value="pl">Poland</option>
+                <option value="pt">Portugal</option>
+                <option value="es">Spain</option>
+                <option value="tr">Turkey</option>
+              </select>
+            </div>
+          </article>
+
+          <article class="main-service-card doctor-service-card">
+            <div class="main-service-card-header">
+              <img src="res/icon-doctors.svg" alt="" />
+              <h2>For doctors</h2>
+              <p>Save time managing visits and cut no-shows by half</p>
+            </div>
+            <div class="main-service-card-country-select">
+              <select aria-label="Choose country">
+                <option value="" selected>Choose country</option>
+                <option value="ar">Argentina</option>
+                <option value="br">Brazil</option>
+                <option value="cl">Chile</option>
+                <option value="co">Colombia</option>
+                <option value="cz">Czech</option>
+                <option value="de">Germany</option>
+                <option value="it">Italy</option>
+                <option value="mx">Mexico</option>
+                <option value="pe">Peru</option>
+                <option value="pl">Poland</option>
+                <option value="pt">Portugal</option>
+                <option value="es">Spain</option>
+                <option value="tr">Turkey</option>
+              </select>
+            </div>
+          </article>
+
+          <article class="main-service-card clinic-service-card">
+            <div class="main-service-card-header">
+              <img src="res/icon-clinics.svg" alt="" />
+              <h2>For clinics</h2>
+              <p>Deliver an exceptional patient experience in your clinic</p>
+            </div>
+            <div class="main-service-card-country-select">
+              <select aria-label="Choose your option">
+                <option value="" selected>Choose your option</option>
+                <option value="2-20">2 to 20 specialists</option>
+                <option value="more-20">More than 20 specialists</option>
+              </select>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner brand logos -->
+    <section class="partner-brands-section">
+      <div class="centered-page-width partner-brands-section-inner">
+        <div class="partner-brands-section-title">
+          <h2>We are a global company with local culture</h2>
+        </div>
+
+        <ul class="partner-brand-logos">
+          <li><a href="#"><img src="res/brand-znanylekarz.svg" alt="ZnanyLekarz" /></a></li>
+          <li><a href="#"><img src="res/brand-doctoralia.svg" alt="Doctoralia" /></a></li>
+          <li><a href="#"><img src="res/brand-miodottore.svg" alt="MioDottore" /></a></li>
+          <li><a href="#"><img src="res/brand-doktortakvimi.svg" alt="DoktorTakvimi" /></a></li>
+          <li><a href="#"><img src="res/brand-znamylekar.svg" alt="ZnamyLekar" /></a></li>
+          <li><a href="#"><img src="res/brand-jameda.svg" alt="Jameda" /></a></li>
+          <li><a href="#"><img src="res/brand-tuotempo.svg" alt="TuoTempo" /></a></li>
+          <li><a href="#"><img src="res/brand-cliniccloud.svg" alt="CliniCloud" /></a></li>
+          <li><a href="#"><img src="res/brand-gipo.svg" alt="Gipo" /></a></li>
+          <li><a href="#"><img src="res/brand-feegow.svg" alt="Feegow" /></a></li>
+          <li><a href="#"><img src="res/brand-mydredm.svg" alt="MyDrEDM" /></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="health-platform-statistics-section" id="trust">
+      <img src="res/logo-mark.svg" alt="" aria-hidden="true" class="statistics-watermark" />
+
+      <div class="centered-page-width statistics-inner">
+        <div class="statistics-introduction">
+          <h2>The world's biggest healthcare platform</h2>
+          <p>
+            We work from 11 offices all over the world, bringing Docplanner Group
+            to life in 13 countries.
+          </p>
+        </div>
+
+        <div class="statistics-grid">
+          <div class="statistics-box">
+            <img src="res/icon-country.svg" alt="" />
+            <h3>Leader in 13 countries</h3>
+            <p>
+              Poland, Brazil, Mexico, Spain, Italy, Germany, Turkey, Colombia,
+              Czech Republic, Portugal, Argentina, Peru and Chile
+            </p>
+          </div>
+
+          <div class="statistics-box">
+            <img src="res/icon-visits.svg" alt="" />
+            <h3>25,000,000 appointments</h3>
+            <p>booked last month</p>
+          </div>
+
+          <div class="statistics-box">
+            <img src="res/icon-patient-stat.svg" alt="" />
+            <h3>100,000,000 patients</h3>
+            <p>visit our websites each month</p>
+          </div>
+
+          <div class="statistics-box">
+            <img src="res/icon-doctor-stat.svg" alt="" />
+            <h3>300,000 active doctors</h3>
+            <p>trust our solutions</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Office locations -->
+    <section class="office-location-section" id="career">
+      <div class="centered-page-width">
+        <div class="office-section-header">
+          <h2>Improve the lives of millions. Change yours forever.</h2>
+          <p>
+            More than 2800 team mates share our vision, goals and passion. With offices
+            in Amsterdam (HQ), Warsaw, Barcelona, Berlin, Istanbul, Rome, Rio, Bologna,
+            Mexico City and Curitiba, we’re always looking for great people to join our
+            mission of helping people live longer, healthier lives.
+          </p>
+        </div>
+
+        <div class="office-location-grid">
+          <article class="office-location-card">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1519197924294-4ba991a11128?auto=format&fit=crop&w=600&q=80" alt="Warsaw" />
+              <div class="office-location-info">
+                <span>Warsaw</span>
+                <span class="office-opening-button">See openings</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="office-location-card">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1583422409516-2895a77efded?auto=format&fit=crop&w=600&q=80" alt="Barcelona" />
+              <div class="office-location-info">
+                <span>Barcelona</span>
+                <span class="office-opening-button">See openings</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="office-location-card">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=600&q=80" alt="Berlin" />
+              <div class="office-location-info">
+                <span>Berlin</span>
+                <span class="office-opening-button">See openings</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="office-location-card">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=600&q=80" alt="Istanbul" />
+              <div class="office-location-info">
+                <span>Istanbul</span>
+                <span class="office-opening-button">See openings</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="office-location-card">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=600&q=80" alt="Rome" />
+              <div class="office-location-info">
+                <span>Rome</span>
+                <span class="office-opening-button">See openings</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="office-location-card">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=600&q=80" alt="Bologna" />
+              <div class="office-location-info">
+                <span>Bologna</span>
+                <span class="office-opening-button">See openings</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="office-location-card">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1598449356475-b9f71db7d847?auto=format&fit=crop&w=600&q=80" alt="Curitiba" />
+              <div class="office-location-info">
+                <span>Curitiba</span>
+                <span class="office-opening-button">See openings</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="office-location-card">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=600&q=80" alt="Rio Janeiro" />
+              <div class="office-location-info">
+                <span>Rio de Janeiro</span>
+                <span class="office-opening-button">See openings</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="office-location-card">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?auto=format&fit=crop&w=600&q=80" alt="Mexico City" />
+              <div class="office-location-info">
+                <span>Mexico City</span>
+                <span class="office-opening-button">See openings</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="office-location-card">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1568632234157-ce7aecd03d0d?auto=format&fit=crop&w=600&q=80" alt="Bogota" />
+              <div class="office-location-info">
+                <span>Bogotá</span>
+                <span class="office-opening-button">See openings</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="office-location-card">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1534351590666-13e3e96b5017?auto=format&fit=crop&w=600&q=80" alt="Amsterdam" />
+              <div class="office-location-info">
+                <span>Amsterdam</span>
+                <span class="office-opening-button">See openings</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Careers call to action -->
+    <section class="careers-call-to-action">
+      <div class="centered-page-width">
+        <h2>Sounds interesting? Join us now!</h2>
+        <a href="#" class="all-openings-button">See all current openings</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Page footer -->
+  <footer class="page-footer">
+    <div class="centered-page-width">
+      <p>
+        We are leaders in 13 countries:
+        <a href="#">Poland</a>, <a href="#">Turkey</a>, <a href="#">Spain</a>,
+        <a href="#">Italy</a>, <a href="#">Germany</a>, <a href="#">Czech Republic</a>,
+        <a href="#">Portugal</a>, <a href="#">Mexico</a>, <a href="#">Colombia</a>,
+        <a href="#">Brazil</a>, <a href="#">Argentina</a>, <a href="#">Peru</a>
+        and <a href="#">Chile</a>
+      </p>
+      <p>
+        www.docplanner.com © 2025
+        <a href="#">Whistleblower Reporting Channel</a>
+        <a href="#">Privacy Policy (Docplanner Ads Tool)</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

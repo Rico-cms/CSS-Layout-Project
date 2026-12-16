@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 145 24" width="145" height="24">
+  <circle cx="11" cy="12" r="9" fill="#00b39b" />
+  <path d="M11 6v6l4 2" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" />
+  <text x="26" y="18" font-family="&#39;Work Sans&#39;, Arial, sans-serif" font-size="18" font-weight="600" fill="#00b39b">TuoTempo</text>
+</svg>
